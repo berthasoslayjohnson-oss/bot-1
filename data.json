@@ -3,12 +3,12 @@
     "alya": {
       "id": 181641,
       "name": "Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san Season 2",
-      "checked": 1796987054
+      "checked": 1797048514
     },
     "ao haru ride": {
       "id": null,
       "name": null,
-      "checked": 1796987057
+      "checked": 1797048516
     },
     "the apothecary diaries": {
       "id": 200929,
@@ -18,152 +18,152 @@
     "attack on titan": {
       "id": null,
       "name": null,
-      "checked": 1796987062
+      "checked": 1797048521
     },
     "blue box": {
       "id": 189123,
       "name": "Blue Box Season 2",
-      "checked": 1796987065
+      "checked": 1797048524
     },
     "boruto: naruto next generations": {
       "id": 165523,
       "name": "BORUTO: NARUTO NEXT GENERATIONS Part 2",
-      "checked": 1796987067
+      "checked": 1797048526
     },
     "case closed": {
       "id": 235,
       "name": "Detective Conan",
-      "checked": 1796987070
+      "checked": 1797048529
     },
     "chihayafuru": {
       "id": null,
       "name": null,
-      "checked": 1796987072
+      "checked": 1797048531
     },
     "classroom of the elite (cote)": {
       "id": null,
       "name": null,
-      "checked": 1796987075
+      "checked": 1797048534
     },
     "dandadan": {
       "id": 198966,
       "name": "Dandadan 3rd Season",
-      "checked": 1796987078
+      "checked": 1797048537
     },
     "the girl i like forgot her glasses": {
       "id": null,
       "name": null,
-      "checked": 1796987080
+      "checked": 1797048539
     },
     "i made friends with the second prettiest girl in my class": {
       "id": null,
       "name": null,
-      "checked": 1796987083
+      "checked": 1797048542
     },
     "insomniacs": {
       "id": null,
       "name": null,
-      "checked": 1796987085
+      "checked": 1797048544
     },
     "jujutsu kaisen": {
       "id": 209895,
       "name": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen",
-      "checked": 1796987088
+      "checked": 1797048547
     },
     "kaguya": {
       "id": 205081,
       "name": "Kaguya-sama wa Kokurasetai: Kanketsu-hen",
-      "checked": 1796987091
+      "checked": 1797048549
     },
     "kimi ni todoke": {
       "id": null,
       "name": null,
-      "checked": 1796987093
+      "checked": 1797048552
     },
     "kono oto tomare": {
       "id": null,
       "name": null,
-      "checked": 1796987096
+      "checked": 1797048554
     },
     "maid sama!": {
       "id": null,
       "name": null,
-      "checked": 1796987098
+      "checked": 1797048557
     },
     "march comes in like a lion": {
       "id": null,
       "name": null,
-      "checked": 1796987101
+      "checked": 1797048559
     },
     "more than a married couple, but not lovers": {
       "id": null,
       "name": null,
-      "checked": 1796987104
+      "checked": 1797048562
     },
     "my little monster": {
       "id": null,
       "name": null,
-      "checked": 1796987106
+      "checked": 1797048564
     },
     "my youth romantic comedy is wrong, as i expected (oregairu)": {
       "id": null,
       "name": null,
-      "checked": 1796987109
+      "checked": 1797048567
     },
     "naruto": {
       "id": 162561,
       "name": "NARUTO\u00d7NINKU",
-      "checked": 1796987112
+      "checked": 1797048570
     },
     "polar opposites": {
       "id": null,
       "name": null,
-      "checked": 1796987114
+      "checked": 1797048572
     },
     "the ramparts of ice": {
       "id": 213805,
       "name": "The Ramparts of Ice Season 2",
-      "checked": 1796987117
+      "checked": 1797048575
     },
     "romantic killer": {
       "id": null,
       "name": null,
-      "checked": 1796987119
+      "checked": 1797048577
     },
     "solo leveling": {
       "id": 213846,
       "name": "Solo Leveling: Beyond the System",
-      "checked": 1796987122
+      "checked": 1797048580
     },
     "toradora": {
       "id": null,
       "name": null,
-      "checked": 1796987125
+      "checked": 1797048582
     },
     "tsuki ga kirei": {
       "id": null,
       "name": null,
-      "checked": 1796987127
+      "checked": 1797048585
     },
     "your lie in april": {
       "id": null,
       "name": null,
-      "checked": 1796987130
+      "checked": 1797048587
     },
     "frieren": {
       "id": 209939,
       "name": "Sousou no Frieren 3rd Season",
-      "checked": 1796987133
+      "checked": 1797048590
     },
     "wotakoi:love is hard for otaku": {
       "id": null,
       "name": null,
-      "checked": 1796987135
+      "checked": 1797048592
     },
     "the apothecary diaries season 3": {
       "id": 195516,
       "name": "The Apothecary Diaries Season 3",
-      "checked": 1796987059
+      "checked": 1797048519
     }
   },
   "posted": [
@@ -198,8 +198,9 @@
     418790,
     424104,
     423032,
-    424270
+    424270,
+    425265
   ],
-  "last_check": 1796987138,
+  "last_check": 1797048595,
   "summary_sent": true
 }
